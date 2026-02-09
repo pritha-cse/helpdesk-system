@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+
+/* login.css */
+/* form group spacing */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+/* labels */
+.form-group label {
+  font-size: 14px;
+  color: #e5e7eb;
+  margin-left: -270px;
+  letter-spacing: 0.4px;
+}
+
+/* inputs */
+.form-group input {
+  padding: 14px 18px;
+  border-radius: 30px;
+  border: 1px solid rgba(255,255,255,0.35);
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  font-size: 15px;
+}
+
+.form-group input::placeholder {
+  color: #cbd5f5;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #c084fc;
+  box-shadow: 0 0 10px rgba(192,132,252,0.7);
+}
+
+/* login button */
+.login-box button {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #8b5cf6, #c084fc);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-box button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(192,132,252,0.9);
+}
+
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+.login-box {
+  width: 420px;
+  padding: 35px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255,255,255,0.25);
+  box-shadow: 0 0 40px rgba(168,85,247,0.6);
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-box button {
+  margin-top: 15px;
+  padding: 14px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #9333ea, #c084fc);
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 20px rgba(192,132,252,0.9);
+}
+
+/* Forgot password link */
+.forgot-link{
+    display:block;
+    text-align:center;
+    margin:15px 0 20px;
+    color:#d8b4ff;              /* LIGHT PURPLE */
+    font-size:14px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.forgot-link:hover{
+    color:#ffffff;
+    text-shadow:0 0 8px rgba(185,128,255,0.8);
+}

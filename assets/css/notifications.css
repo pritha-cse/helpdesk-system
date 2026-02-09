@@ -1,0 +1,196 @@
+/* Background */
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#2b1055,#7597de);
+    min-height:100vh;
+}
+
+/* Navbar */
+.navbar{
+    height:60px;
+    padding:0 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,.25);
+    color:#fff;
+    backdrop-filter: blur(12px);
+}
+
+.logo{
+    font-size:22px;
+    font-weight:600;
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+
+.logo span{
+    letter-spacing:.5px;
+}
+
+.nav-btn{
+    color:#fff;
+    text-decoration:none;
+    padding:8px 16px;
+    border-radius:20px;
+    background:rgba(255,255,255,.15);
+    transition:.3s;
+}
+.nav-btn:hover{
+    background:rgba(255,255,255,.25);
+}
+
+/* Page center */
+.page-wrapper{
+    display:flex;
+    justify-content:center;
+    padding-top:40px;
+}
+
+/* Card */
+.notify-card{
+    width:520px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(16px);
+    border-radius:18px;
+    padding:25px;
+    color:#fff;
+    box-shadow:0 30px 60px rgba(0,0,0,.35);
+}
+
+.notify-card h2{
+    margin-bottom:20px;
+    text-align:center;
+}
+
+/* Animation */
+.animate-fade{
+    animation:fadeUp .6s ease;
+}
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(20px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+/* Notification item */
+.notify-item{
+    display:flex;
+    gap:15px;
+    padding:14px;
+    margin-bottom:14px;
+    border-radius:14px;
+    background:rgba(255,255,255,.12);
+    transition:.3s;
+}
+
+.notify-item:hover{
+    background:rgba(255,255,255,.22);
+    transform:translateX(4px);
+}
+
+/* Icon */
+.notify-icon{
+    font-size:22px;
+    color:#ffd369;
+}
+
+/* Text */
+.notify-content{
+    flex:1;
+}
+
+.notify-text{
+    font-size:15px;
+}
+
+.notify-time{
+    font-size:12px;
+    opacity:.7;
+    margin-top:4px;
+}
+
+/* PAGE BACKGROUND */
+.theme-bg{
+    min-height:100vh;
+    background:linear-gradient(135deg,#120a3a,#4b3fa7);
+    color:#fff;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* TOP BAR */
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 40px;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:600;
+}
+
+.back-btn{
+    color:#cbb7ff;
+    text-decoration:none;
+    font-size:14px;
+}
+
+/* CONTAINER */
+.notify-container{
+    max-width:720px;
+    margin:30px auto;
+    padding:20px;
+}
+
+.page-title{
+    margin-bottom:20px;
+}
+
+/* CARD */
+.notify-card{
+    display:flex;
+    gap:15px;
+    background:rgba(255,255,255,0.12);
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:14px;
+    backdrop-filter: blur(8px);
+    transition:transform .2s;
+}
+
+.notify-card:hover{
+    transform:scale(1.02);
+}
+
+.notify-icon{
+    font-size:22px;
+}
+
+.notify-text{
+    flex:1;
+}
+
+.notify-time{
+    font-size:12px;
+    opacity:.7;
+    margin-top:6px;
+}
+
+/* EMPTY */
+.notify-empty{
+    text-align:center;
+    opacity:.8;
+    margin-top:60px;
+}
+
+/* ANIMATION */
+.fade-in{
+    animation:fadeIn .6s ease;
+}
+@keyframes fadeIn{
+    from{opacity:0;transform:translateY(10px)}
+    to{opacity:1;transform:none}
+}

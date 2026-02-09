@@ -1,0 +1,159 @@
+.page-wrapper{
+  min-height:100vh;
+  background:linear-gradient(135deg,#2b145f,#4f5bd5);
+  color:#fff;
+  font-family:'Segoe UI',sans-serif;
+}
+
+/* NAVBAR */
+.topbar{
+  height:60px;
+  background:rgba(0,0,0,.25);
+  backdrop-filter:blur(10px);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 25px;
+  animation:slideDown .6s ease;
+}
+
+.brand{
+  font-size:22px;
+  font-weight:700;
+}
+
+.back-btn{
+  text-decoration:none;
+  color:#fff;
+  padding:6px 14px;
+  border-radius:18px;
+  background:rgba(255,255,255,.2);
+  transition:.3s;
+}
+.back-btn:hover{
+  background:rgba(255,255,255,.35);
+}
+
+/* CONTENT */
+.content{
+  padding:40px;
+  animation:fadeIn .7s ease;
+}
+
+.page-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+}
+
+.create-btn{
+  background:linear-gradient(135deg,#9b5cff,#b983ff);
+  color:#fff;
+  padding:10px 20px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  box-shadow:0 10px 20px rgba(0,0,0,.25);
+  transition:.3s;
+}
+.create-btn:hover{
+  transform:translateY(-2px);
+}
+
+/* TABLE */
+.table-wrapper{
+  display:flex;
+  justify-content:center;
+}
+
+.tickets-table{
+  width:85%;
+  border-collapse:collapse;
+  background:rgba(255,255,255,.12);
+  backdrop-filter:blur(14px);
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 20px 40px rgba(0,0,0,.3);
+}
+
+.tickets-table th,
+.tickets-table td{
+  padding:14px;
+  text-align:center;
+}
+
+.tickets-table thead{
+  background:rgba(0,0,0,.25);
+}
+
+.tickets-table tr{
+  border-bottom:1px solid rgba(255,255,255,.15);
+}
+
+.tickets-table tbody tr:hover{
+  background:rgba(255,255,255,.12);
+}
+
+/* BADGES */
+.badge{
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:600;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+
+.badge.high{
+  background:#ff4d6d;
+}
+.badge.high::before{
+  content:"🔥";
+}
+
+.badge.medium{
+  background:#ffc107;
+  color:#000;
+}
+.badge.medium::before{
+  content:"⚡";
+}
+
+.badge.low{
+  background:#20c997;
+}
+.badge.low::before{
+  content:"🌿";
+}
+
+.badge.open{
+  background:#0d6efd;
+}
+.badge.closed{
+  background:#6c757d;
+}
+
+/* VIEW BUTTON */
+.view-btn{
+  padding:6px 16px;
+  background:rgba(255,255,255,.2);
+  color:#fff;
+  text-decoration:none;
+  border-radius:18px;
+  transition:.3s;
+}
+.view-btn:hover{
+  background:rgba(255,255,255,.35);
+}
+
+/* ANIMATION */
+@keyframes slideDown{
+  from{transform:translateY(-20px);opacity:0}
+  to{transform:translateY(0);opacity:1}
+}
+@keyframes fadeIn{
+  from{opacity:0}
+  to{opacity:1}
+}
